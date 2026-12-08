@@ -1,5 +1,19 @@
+# dependencies
 node_modules
+
+# next.js build
 .next/
-.env.local
+out/
+
+# environment & secret API keys
+.env
+.env*.local
+
+# typescript & logs
 tsconfig.tsbuildinfo
+next-env.d.ts
 *.log
+
+# OS / editor junk
+.DS_Store
+node_modules
